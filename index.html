@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cara - Ecommerce Website | Made by Zahida Parveen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">cara<span>.</span></div>
+        <nav><a href="#" class="active">Home</a><a href="#shop">Shop</a><a href="#">Blog</a><a href="#">About</a><a
+                href="#">Contact</a></nav>
+        <div>🛒 <span id="count">0</span></div>
+    </header>
+
+    <section id="hero">
+        <div>
+            <h4>Trade-in-offer</h4>
+            <h2>Super value deals</h2>
+            <h1>On all products</h1>
+            <p>Save more with coupons & up to 70% off!</p><button
+                onclick="document.getElementById('shop').scrollIntoView()">Shop Now</button>
+        </div>
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&q=80">
+    </section>
+
+    <section class="section">
+        <div class="features">
+            <div class="feat"><img
+                    src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&q=80"><br><span>Free
+                    Shipping</span></div>
+            <div class="feat"><img
+                    src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&q=80"><br><span>Online
+                    Order</span></div>
+            <div class="feat"><img
+                    src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=400&q=80"><br><span>Save
+                    Money</span></div>
+            <div class="feat"><img
+                    src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=400&q=80"><br><span>Promotions</span>
+            </div>
+            <div class="feat"><img
+                    src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&q=80"><br><span>Happy
+                    Sell</span></div>
+            <div class="feat"><img
+                    src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80"><br><span>24/7
+                    Support</span></div>
+        </div>
+
+        <h2 id="shop">Featured Products</h2>
+        <p>Summer Collection New Modern Design - By Zahida Parveen</p>
+        <div class="products" id="pro1"></div>
+    </section>
+
+    <div class="banner">
+        <p>Repair Services</p>
+        <h2>Up to <span>70% Off</span> - All T-Shirts & Accessories</h2><button
+            onclick="document.getElementById('shop').scrollIntoView()">Explore More</button>
+    </div>
+
+    <section class="section">
+        <h2>New Arrivals</h2>
+        <p>Summer Collection New Modern Design</p>
+        <div class="products" id="pro2"></div>
+    </section>
+
+    <section class="sm-banner">
+        <div
+            style="background:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.3)),url('https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80');background-size:cover">
+            <h4>crazy deals</h4>
+            <h2>buy 1 get 1 free</h2><span>The best classic dress is on sale at cara</span><button
+                onclick="document.getElementById('shop').scrollIntoView()">Learn More</button>
+        </div>
+        <div
+            style="background:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.3)),url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80');background-size:cover">
+            <h4>spring/summer</h4>
+            <h2>upcomming season</h2><span>The best classic dress is on sale at cara</span><button
+                onclick="document.getElementById('shop').scrollIntoView()">Collection</button>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div>
+            <h3>Sign Up For Newsletters</h3>
+            <p>Get E-mail updates about our latest shop and special offers.</p>
+        </div>
+        <div><input placeholder="Your email address"><button onclick="alert('Thank You! Subscribed')">Sign Up</button>
+        </div>
+    </section>
+
+    <footer>
+        <div>
+            <h2>cara.</h2>
+            <p><b>Contact</b><br>Address: Gilgit, Pakistan<br>Phone: +92 300 0000000<br>Hours: 10:00 -
+                18:00<br><br><b>Made by: Zahida Parveen and Riyan Abbas</b></p>
+        </div>
+        <div>
+            <h4>About</h4><a href="#">About Us</a><a href="#">Delivery Information</a><a href="#">Privacy Policy</a><a
+                href="#">Terms & Conditions</a>
+        </div>
+        <div>
+            <h4>My Account</h4><a href="#">Sign In</a><a href="#">View Cart</a><a href="#">My Wishlist</a><a
+                href="#">Track My Order</a>
+        </div>
+        <div>
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <p>Secured Payment Gateways</p>
+            <p>💳 Visa | Mastercard | COD</p>
+        </div>
+    </footer>
+    <p style="text-align:center;padding:10px;font-size:12px;color:#777">© 2026 Cara - Made by Zahida Parveen | HTML CSS
+        Ecommerce Template</p>
+
+    <div id="detail">
+        <div id="detailBox">
+            <img id="dImg">
+            <div>
+                <h2 id="dName"></h2>
+                <p id="dDesc" style="color:#555;margin:10px 0"></p>
+                <h3 id="dPrice" style="color:#088178"></h3><br>
+                <select style="padding:8px">
+                    <option>Select Size</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                </select><br><br>
+                <button onclick="addFromDetail()"
+                    style="background:#088178;color:#fff;padding:12px 25px;border:none;border-radius:5px;cursor:pointer">Add
+                    To Cart</button>
+                <button onclick="closeDetail()" style="padding:12px 15px;margin-left:8px;cursor:pointer">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
